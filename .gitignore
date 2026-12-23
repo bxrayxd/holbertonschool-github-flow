@@ -8,3 +8,5 @@
 
 # Backup files
 *~
+#scripts
+conflict-workflow.sh
